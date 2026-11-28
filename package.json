@@ -1,7 +1,7 @@
 {
   "name": "pi-beavernet",
   "version": "0.1.0",
-  "description": "BeaverNet provider extension for the Pi coding agent \u2014 a dynamic, self-refreshing catalog of models from https://net.beaverai.org/",
+  "description": "BeaverNet provider extension for the Pi coding agent — a dynamic, self-refreshing catalog of models from https://net.beaverai.org/",
   "keywords": [
     "pi-package",
     "pi-extension",
@@ -9,6 +9,11 @@
     "llm",
     "openai-compatible"
   ],
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/synth-mania/pi-beavernet.git"
+  },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
   },
@@ -17,5 +22,8 @@
       "./extensions/beavernet.ts"
     ]
   },
-  "license": "GPL-3.0-or-later"
+  "files": [
+    "extensions",
+    "CHANGELOG.md"
+  ]
 }
