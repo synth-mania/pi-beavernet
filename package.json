@@ -16,5 +16,6 @@
     "extensions": [
       "./extensions/beavernet.ts"
     ]
-  }
+  },
+  "license": "GPL-3.0-or-later"
 }

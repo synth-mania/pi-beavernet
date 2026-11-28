@@ -86,4 +86,5 @@ pi remove git:github.com/synth-mania/pi-beavernet
 
 ## License
 
-TBD — pending the maintainer's choice (no LICENSE file yet).
+GPLv3 (see [LICENSE](LICENSE)); the extension header carries the SPDX
+identifier `GPL-3.0-or-later`.
