@@ -1,0 +1,20 @@
+{
+  "name": "pi-beavernet",
+  "version": "0.1.0",
+  "description": "BeaverNet provider extension for the Pi coding agent \u2014 a dynamic, self-refreshing catalog of models from https://net.beaverai.org/",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "beavernet",
+    "llm",
+    "openai-compatible"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/beavernet.ts"
+    ]
+  }
+}
